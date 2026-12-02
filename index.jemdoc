@@ -22,7 +22,14 @@ I am currently a Postdoctoral Fellow at the [https://pli.princeton.edu/ Princeto
 
 I received my Ph.D. in Electrical Engineering from the University of Virginia in 2024, where I was advised by Professor [https://cshen317.github.io/ Cong Shen]. During my Ph.D. (2021–2024), I was honored to be supported by the [https://www.bloomberg.com/company/stories/announcing-bloomberg-data-science-ph-d-fellowship-winners-2021-2022 Bloomberg Data Science Ph.D. fellowship].
 
-My research centers on intelligent decision-making, with a growing focus on integrating reinforcement learning and large language models. I develop principled methods grounded in reinforcement learning, multi-armed bandits, game theory, and multi-agent systems, and apply them to emerging problems in wireless communications, recommender systems, and language-model-based agents. My broader goal is to build adaptive, reliable, and scalable intelligent systems capable of learning and making decisions in complex, interactive environments.
+My research seeks to establish the *foundations of eﬀicient agentic intelligence*, enabling foundation-model agents to learn and adapt eﬀiciently by making better use of available information. I pursue three connected directions: *model training*, extracting richer signals from supervision; *system design*, adapting agents through interaction; and *theoretical foundations*, uncovering the principles that enable eﬀicient learning. My approach connects algorithm design and empirical investigation with theoretical analysis, advancing agent capabilities while understanding what makes their improvement possible.
+
+
+#My research centers on intelligent decision-making, with a growing focus on integrating reinforcement learning and large language models. I develop principled methods grounded in reinforcement learning, multi-armed bandits, game theory, and multi-agent systems, and apply them to emerging problems in wireless communications, recommender systems, and language-model-based agents. My broader goal is to build adaptive, reliable, and scalable intelligent systems capable of learning and making decisions in complex, interactive environments.
+
+~~~
+I am currently on the job market for both academia and industrial positions. I'd love to connect about opportunities. Please get [chengshuai@princeton.edu in touch]!
+~~~
 
 
 #My research interests lie in machine learning, with a focus on intelligent decision-making. Specifically, I work on:
